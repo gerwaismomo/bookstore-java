@@ -1,0 +1,6 @@
+---
+spring:
+  config.activate.on-profile: cloud
+cds:
+  index-page.enabled: true
+  data-source.auto-config.enabled: true

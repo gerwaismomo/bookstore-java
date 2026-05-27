@@ -65,9 +65,6 @@ Content-Type: application/json
 GET https://9f4ced66trial-dev-bookstore.cfapps.us10-001.hana.ondemand.com/odata/v4/BooksService/Books(abed2f7a-c50e-4bc5-89fd-9a00a54b4b16)
 Accept: application/json
 
-
-
-
 ### Read Products
 GET http://localhost:8080/odata/v4/AdminService/Products
 Accept: application/json

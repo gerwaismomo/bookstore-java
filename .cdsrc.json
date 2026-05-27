@@ -1,8 +1,12 @@
 {
   "requires": {
-    "[production]": {
+    "[producton]": {
       "auth": "xsuaa",
       "db": "hana"
-    }
+    },
+    "db": "hana"
+  },
+  "hana": {
+    "deploy-format": "hdbtable"
   }
 }
