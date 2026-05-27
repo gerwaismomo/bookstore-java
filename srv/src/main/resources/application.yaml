@@ -2,7 +2,7 @@
 ---
 spring:
   config.activate.on-profile: cloud
-  #sql.init.platform: h2
+  sql.init.platform: h2
 cds:
   index-page.enabled: true
   data-source.auto-config.enabled: false
